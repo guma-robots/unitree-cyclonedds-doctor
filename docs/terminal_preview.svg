@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="516" viewBox="0 0 980 516">
+  <rect width="980" height="516" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect width="980" height="36" rx="12" fill="#1E293B"/>
+  <rect y="24" width="980" height="12" fill="#1E293B"/>
+  <circle cx="22" cy="18" r="6" fill="#EF4444"/>
+  <circle cx="42" cy="18" r="6" fill="#F59E0B"/>
+  <circle cx="62" cy="18" r="6" fill="#10B981"/>
+  <text x="490" y="22" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#94A3B8">unitree-cyclonedds-doctor v1.0.0 — Live Terminal Output</text>
+  <text x="20" y="66" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#38BDF8">$ unitree-cyclonedds-doctor diagnose --robot g1 --xml examples/sample_cyclonedds_bad.xml</text>
+  <text x="20" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#E2E8F0">unitree-cyclonedds-doctor v1.0.0 | Robot: Unitree G1 / G1 EDU (29-DoF) | Domain: 0</text>
+  <text x="20" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#F87171">Verdict: FAIL (errors=1, warnings=4)</text>
+  <text x="20" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#E2E8F0">UDP Probe: loopback=3/3 avg=0.191ms | multicast_ttl0=True</text>
+  <text x="20" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#E2E8F0">RTPS Ports: discovery_mcast=7400/udp user_mcast=7401/udp ufw=7400:7417/udp</text>
+  <text x="20" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#E2E8F0">Environment Checks:</text>
+  <text x="20" y="186" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">  [WARN] RMW_IMPLEMENTATION: Unset (ROS 2 defaults to FastDDS unless overridden).</text>
+  <text x="20" y="206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">         fix -&gt; export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp</text>
+  <text x="20" y="226" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#34D399">  [OK  ] ROS_DOMAIN_ID: default (0)</text>
+  <text x="20" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">  [WARN] CYCLONEDDS_URI: Unset; CycloneDDS will probe all host NICs including Wi-Fi/Docker.</text>
+  <text x="20" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">         fix -&gt; export CYCLONEDDS_URI=file://$PWD/cyclonedds.xml</text>
+  <text x="20" y="286" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#E2E8F0">XML Audit (examples\sample_cyclonedds_bad.xml): valid=True passed=False nics=[&#x27;wlan0&#x27;]</text>
+  <text x="20" y="306" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#E2E8F0">Remediation Checklist:</text>
+  <text x="20" y="326" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">  1. [WARN] RMW_IMPLEMENTATION: Unset (ROS 2 defaults to FastDDS unless overridden).</text>
+  <text x="20" y="346" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">     -&gt; export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp</text>
+  <text x="20" y="366" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">  2. [WARN] CYCLONEDDS_URI: Unset; CycloneDDS will probe all host NICs including Wi-Fi/Docker.</text>
+  <text x="20" y="386" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">     -&gt; export CYCLONEDDS_URI=file://$PWD/cyclonedds.xml</text>
+  <text x="20" y="406" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">  3. [WARN] cyclonedds.xml: Pinned interface &#x27;wlan0&#x27; looks like Wi-Fi/container/VPN rather than wired Ethernet.</text>
+  <text x="20" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">     -&gt; Switch to your wired Gigabit interface (e.g., eth0 or enp*).</text>
+  <text x="20" y="446" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#F87171">  4. [ERROR] cyclonedds.xml: AllowMulticast is false without any &lt;Peers&gt;&lt;Peer Address=&quot;...&quot;/&gt;&lt;/Peers&gt;; discovery will ...</text>
+  <text x="20" y="466" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">     -&gt; Either enable AllowMulticast=true or add --peer-ip &lt;ROBOT_LAN_IP&gt;.</text>
+  <text x="20" y="486" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#FBBF24">  5. [WARN] cyclonedds.xml: MaxMessageSize=4096B exceeds standard 1500 MTU UDP payload (1472B) and risks IP fragmentat...</text>
+</svg>

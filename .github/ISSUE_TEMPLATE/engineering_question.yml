@@ -1,0 +1,19 @@
+name: "ROS 2 / CycloneDDS Engineering Question"
+description: "Paste your unitree-cyclonedds-doctor output for help fixing DDS discovery or NIC binding."
+title: "[Q&A] "
+labels: ["question"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: Robot Model, OS & ROS 2 Distro
+      placeholder: "e.g., Unitree G1 EDU, Ubuntu 22.04, ROS 2 Humble"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Doctor Output & Network Setup
+      placeholder: "Paste output of: unitree-cyclonedds-doctor diagnose --robot g1"
+    validations:
+      required: true

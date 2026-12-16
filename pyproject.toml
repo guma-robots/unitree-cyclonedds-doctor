@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-cyclonedds-doctor"
+version = "1.0.0"
+description = "Zero-dependency 10-second ROS 2 & CycloneDDS network, MTU, UDP port, and XML diagnostic CLI for Unitree G1, Go2, B2, R1, and H2-X robots."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"}
+]
+keywords = ["unitree", "cyclonedds", "ros2", "robotics", "unitree-g1", "unitree-go2", "unitree-b2", "sim2real", "diagnostics"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+unitree-cyclonedds-doctor = "unitree_cyclonedds_doctor.cli:main"
+cyclonedds-doctor = "unitree_cyclonedds_doctor.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/guma-robots/unitree-cyclonedds-doctor"
+Repository = "https://github.com/guma-robots/unitree-cyclonedds-doctor"
+Issues = "https://github.com/guma-robots/unitree-cyclonedds-doctor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
