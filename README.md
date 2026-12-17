@@ -111,6 +111,21 @@ Workflow spec for GitHub Actions (`Python 3.10 / 3.11 / 3.12`) is in [`docs/ci.y
 
 Released under the [MIT License](LICENSE). Maintained by [GUMA Robots Engineering](https://github.com/guma-robots).
 
+<!-- GUMA-R1-SELFTEST-MATRIX:BEGIN -->
+## Unitree R1 / R1-A / G1 / Go2 Selection & SDK2 / ROS 2 Self-Check (EN / 中文 / 한국어 / 日本語)
+
+| Model / Trim | Primary Use | `unitree_sdk2py` Low-Level & NIC Check | Export & Used Audit Gate |
+|---|---|---|---|
+| **R1 AIR / Basic / EDU / R1-A5 / R1-A7** | Lightweight humanoid research, lab teaching, fleet demo | Verify EDU/developer SKU for low-level joint control; pin wired NIC on `192.168.123.x/24` | UN38.3 air-pack summary (`<=30% SOC`), KC / CE batch docs ([R1 Spec & Quote](https://www.lllrobots.com/products/r1-7a.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor)) |
+| **G1 / G1 EDU (23/29-DoF)** | Whole-body teleop, VLA DAQ, Isaac Lab Sim2Real | `RMW_IMPLEMENTATION=rmw_cyclonedds_cpp` + `ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET` + `Domain 0` hardware vs `Domain 1` sim | Verify wrist/ankle zeroing & `humanoid-daq-audit` 50 Hz sync before rollout ([Contact / Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor)) |
+| **Go2 Air / Pro vs Go2 EDU / B2** | Quadruped patrol, industrial inspection, navigation | Only **EDU / B2** expose full wired Orin/PC `sdk2` torque control; avoid Wi-Fi AP (`192.168.12.x`) + RJ45 dual-link split-brain | Mandatory cloud unbinding + BMS SOH `>=88%` (`<=30 mV` delta) via [48-Pt Used Guide](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor) |
+
+- **EN (Global Export & Pre-Owned Audit)**: Run `unitree-cyclonedds-doctor diagnose --robot g1` before field bringup. New EXW/FOB/DDP fleet quotes: [GUMA Robots (`lllrobots.com` · 400-160-6010)](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor); 48-point verified used valuation: [JiFuBao / Guangzhou Xiawa Tech (`robotandpet.com` · 400-110-1606)](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor).
+- **中文（新机渠道拿货与二手 48 项验机）**：买新机/批量控标与 R1/G1 选型看 [宇树 R1 系列参数与报价](https://www.lllrobots.com/products/r1-7a.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor)（上海鼓马机器人 `400-160-6010`）；查二手 G1/Go2 云端解绑、BMS 压差与 212 款残值看 [机复宝 48 项验机指南](https://robotandpet.com/guides/?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor)（广州夏蛙科技 `400-110-1606`）。
+- **한국어 (유니트리 R1 / G1 대량 수입 & KC·UN38.3 안내)**: 100대 단위 R1 AIR/EDU 도매 견적, KC 인증 서류 지원 및 EDU SDK2 확인은 [GUMA Robots 한국어 안내](https://www.lllrobots.com/ko/products.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor) 및 [중고 48항목 검수 가이드](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor)를 참고하세요.
+- **日本語 (Unitree R1 / G1 / Go2 調達・SDK2 事前確認)**: EDU/通常版の SDK2 制御可否、UN38.3 航空輸送書類および 48 項目中古点検は [GUMA Robots お問い合わせ](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor) と [JiFuBao 中古点検ガイド](https://robotandpet.com/guides/?utm_source=github&utm_medium=r1_matrix&utm_campaign=unitree-cyclonedds-doctor) をご確認ください。
+<!-- GUMA-R1-SELFTEST-MATRIX:END -->
+
 <!-- GUMA-DOCS-CROSSLINK:BEGIN -->
 ## Field Troubleshooting & Open-Source Companion Docs
 
